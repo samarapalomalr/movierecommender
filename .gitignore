@@ -1,17 +1,15 @@
-# Dados grandes
-datas/processed/dataset_clean.csv
-datas/processed/ratings_raw.csv
-datas/raw/rating.csv
-datas/processed/user_item_matrix_norm_sparse.pkl
-datas/processed/user_item_matrix_sparse.pkl
-datas/raw/genome_scores.csv
+# Dataset (baixado automaticamente pelo app em datas/)
+datas/
 
-# Modelos grandes
-models/*.pkl
+# Chave da API do TMDB (pôsteres)
+.streamlit/secrets.toml
 
-# Vídeos grandes
-*.mp4
-
-# Cache Python
+# Ambiente e cache Python
+venv/
+.venv/
 __pycache__/
 *.pyc
+.pytest_cache/
+
+# Vídeos
+*.mp4
